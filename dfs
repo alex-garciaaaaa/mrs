@@ -1,0 +1,386 @@
+export const SPONSOR_TIERS = {
+  4: "Platinum",
+  3: "Gold",
+  2: "Silver",
+  1: "Bronze",
+  0: "Affiliates",
+};
+
+export const PLATINUM_SPONSORS = [
+  {
+    name: "MIT Edgerton Center",
+    tier: 4,
+    img: "mit_edgerton.svg",
+    link: "https://edgerton.mit.edu/"
+  },
+  {
+    name: "Magna",
+    tier: 4,
+    img: "magna.png",
+    link: "https://www.magna.com/"
+  },
+  {
+    name: "Palmer",
+    tier: 4,
+    img: "palmer.png",
+    link: "https://www.palmermotorsportspark.com/"
+  },
+];
+
+export const GOLD_SPONSORS = [
+  {
+    name: "Accel",
+    tier: 3,
+    img: "accel.png",
+    link: "https://www.accel.com/"
+  },
+  {
+    name: "General Motors",
+    tier: 3,
+    img: "gm.png",
+    link: "https://www.gm.com/"
+  },
+  {
+    name: "MegaRide",
+    tier: 3,
+    img: "megaride.png",
+    link: "https://www.megaride.eu/"
+  },
+  {
+    name: "MIT EECS",
+    tier: 3,
+    img: "mit_eecs.png",
+    link: "https://www.eecs.mit.edu/"
+    invert: true,
+  },
+  {
+    name: "MIT MechE",
+    tier: 3,
+    img: "meche.png",
+    link: "https://meche.mit.edu/"
+  },
+  {
+    name: "Sigmatex",
+    tier: 3,
+    img: "sigmatex.png",
+    link: "https://www.sigmatex.com/"
+  },
+];
+
+export const SILVER_SPONSORS = [
+  {
+    name: "Altium",
+    tier: 2,
+    img: "altium.png",
+    link: "https://www.altium.com/"
+  },
+  {
+    name: "Ansys",
+    tier: 2,
+    img: "ansys.png",
+    link: "https://www.ansys.com/"
+  },
+  {
+    name: "ASML",
+    tier: 2,
+    img: "asml.png",
+    link: "https://www.asml.com/en"
+  },
+  {
+    name: "Brembo",
+    tier: 2,
+    img: "brembo.png",
+    link: "https://www.brembo.com/en"
+  },
+  {
+    name: "Crabi Robotics",
+    tier: 2,
+    img: "crabi.png",
+    link: "https://www.crabi-robotics.com/"
+  },
+  {
+    name: "Dive",
+    tier: 2,
+    img: "dive.png",
+    link: "https://www.divecae.com/industry/automotive"
+  },
+  {
+    name: "F.M. Callahan & Son",
+    tier: 2,
+    img: "fm_callahan.png",
+    link: "https://www.fmcallahan.com/"
+  },
+  {
+    name: "Formlabs",
+    tier: 2,
+    img: "formlabs.png",
+    link: "https://formlabs.com/"
+  },
+  {
+    name: "Gearworks",
+    tier: 2,
+    img: "gearworks.png",
+    link: "https://www.gear-shaping.com/"
+  },
+  {
+    name: "Gene Haas Foundation",
+    tier: 2,
+    img: "gene_haas.png",
+    link: "https://www.ghaasfoundation.org/"
+  },
+  {
+    name: "Kissoft",
+    tier: 2,
+    img: "kissoft.png",
+    link: "https://www.kisssoft.com/en"
+  },
+  {
+    name: "LEMO",
+    tier: 2,
+    img: "lemo.png",
+    link: "https://www.lemo.com/en"
+  },
+  {
+    name: "M.S. Ambrogio North America",
+    tier: 2,
+    img: "ambrogio.png",
+    link: "https://msambrogiogroup.com/"
+  },
+  {
+    name: "Segments.ai",
+    tier: 2,
+    img: "segments.png",
+    link: "https://segments.ai/"
+  },
+  {
+    name: "Toyota Racing Development",
+    tier: 2,
+    img: "trd.png",
+    link: "https://www.toyota.com/racing/"
+  },
+];
+
+export const BRONZE_SPONSORS = [
+  {
+    name: "AirTech",
+    tier: 1,
+    img: "airtech.png",
+    link: "https://airtech.com/"
+  },
+  {
+    name: "Blue Origin",
+    tier: 1,
+    img: "blue_origin.png",
+    link: "https://www.blueorigin.com/"
+  },
+  {
+    name: "Evonik",
+    tier: 1,
+    img: "evonik.png",
+    link: "https://www.evonik.com/en.html"
+  },
+  {
+    name: "Festo",
+    tier: 1,
+    img: "festo.png",
+    link: "https://www.festo.com/us/en/"
+  },
+  {
+    name: "Formosa System",
+    tier: 1,
+    img: "formosa.png",
+  },
+  {
+    name: "FUTEK",
+    tier: 1,
+    img: "futek.png",
+    link: "https://www.futek.com/"
+  },
+  {
+    name: "Ingersoll Rand",
+    tier: 1,
+    img: "ingersoll.png",
+    link: "https://www.ingersollrand.com/en-us/"
+  },
+  {
+    name: "Maxon",
+    tier: 1,
+    img: "maxon.png",
+    link: "https://www.maxongroup.com/en-us"
+  },
+  {
+    name: "MIT AeroAstro",
+    tier: 1,
+    img: "mit_aeroastro.png",
+    link: "https://aeroastro.mit.edu/"
+  },
+  {
+    name: "Moza",
+    tier: 1,
+    img: "moza.png",
+    link: "https://mozaracing.com/"
+  },
+  {
+    name: "Oligo",
+    tier: 1,
+    img: "oligo.png",
+    link: "https://www.oligospace.com/"
+  },
+  {
+    name: "QuesTek",
+    tier: 1,
+    img: "questek.png",
+    link: "https://questek.com/"
+  },
+  {
+    name: "Redbull",
+    tier: 1,
+    img: "redbull.png",
+    link: "https://www.redbull.com/us-en"
+  },
+  {
+    name: "Silverthin Bearings",
+    tier: 1,
+    img: "silverthin.png",
+    link: "https://www.silverthin.com/"
+  },
+  {
+    name: "Taylor Race Engineering",
+    tier: 1,
+    img: "taylor.png",
+    link: "https://www.taylor-race.com/"
+  },
+];
+
+export const AFFILIATES = [
+  {
+    name: "Bolt Depot",
+    tier: 0,
+    img: "boltdepot.png",
+    link: "https://boltdepot.com/"
+  },
+  {
+    name: "DICKEY-John",
+    tier: 0,
+    img: "dickey_john.png",
+    link: "https://dickey-john.com/"
+  },
+  {
+    name: "East Coast Powdercoating",
+    tier: 0,
+    img: "eastcoast.png",
+    link: "https://eastcoastperfectioncoatings.com/"
+  },
+  {
+    name: "Edmund Optics",
+    tier: 0,
+    img: "edmund_optics.png",
+    link: "https://www.edmundoptics.com/"
+  },
+  {
+    name: "Eibach",
+    tier: 0,
+    img: "eibach.png",
+    link: "https://eibach.com/"
+  },
+  {
+    name: "Extreme Canopy",
+    tier: 0,
+    img: "extreme_canopy.png",
+    link: "https://www.extremecanopy.com/"
+  },
+  {
+    name: "Hi-Temp Brazing",
+    tier: 0,
+    img: "hitemp_brazing.png",
+    link: "https://www.hitempbrazing.com/"
+  },
+  {
+    name: "Igus",
+    tier: 0,
+    img: "igus.png",
+    link: "https://www.igus.com/"
+  },
+  {
+    name: "Jane Street",
+    tier: 0,
+    img: "jane_street.png",
+    link: "https://www.janestreet.com/"
+  },
+  {
+    name: "Karen O'Neill",
+    tier: 0,
+    img: "karen_oneill.png",
+    link: ""
+  },
+  {
+    name: "Mach Industries",
+    tier: 0,
+    img: "mach_industries.png",
+    link: "https://machindustries.com/"
+  },
+  {
+    name: "Master Bond",
+    tier: 0,
+    img: "masterbond.png",
+    link: "https://www.masterbond.com/"
+  },
+  {
+    name: "MITEI",
+    tier: 0,
+    img: "mitei.png",
+    link: "https://energy.mit.edu/"
+  },
+  {
+    name: "Molex",
+    tier: 0,
+    img: "molex.png",
+    link: "https://www.molex.com/en-us/home"
+  },
+  {
+    name: "DuPont",
+    tier: 0,
+    img: "nomex.png",
+    link: "https://www.dupont.com/"
+  },
+  {
+    name: "Palo Alto Networks",
+    tier: 0,
+    img: "palo_alto.png",
+    link: "https://www.paloaltonetworks.com/"
+  },
+  {
+    name: "SKF",
+    tier: 0,
+    img: "skf.png",
+    link: "https://www.skf.com/group"
+  },
+  {
+    name: "Stoke Space",
+    tier: 0,
+    img: "stoke_space.png",
+    link: "https://www.stokespace.com/"
+  },
+  {
+    name: "West Shade",
+    tier: 0,
+    img: "westshade.png",
+    link: "https://westshade.com/"
+  },
+];
+
+export const SPONSORS_GROUPED = [
+  PLATINUM_SPONSORS,
+  GOLD_SPONSORS,
+  SILVER_SPONSORS,
+  BRONZE_SPONSORS,
+  AFFILIATES,
+];
+
+export const SPONSORS = [
+  ...PLATINUM_SPONSORS,
+  ...GOLD_SPONSORS,
+  ...SILVER_SPONSORS,
+  ...BRONZE_SPONSORS,
+  ...AFFILIATES,
+];
